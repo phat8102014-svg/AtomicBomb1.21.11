@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "bom",
+  "version": "1.0.0",
+  "name": "Atomic Bomb",
+  "environment": "*",
+  "entrypoints": { "main": ["com.bom.BomMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

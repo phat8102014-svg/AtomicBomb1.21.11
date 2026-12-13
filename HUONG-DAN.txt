@@ -1,0 +1,32 @@
+MOD ATOMIC BOMB - Fabric, Minecraft 1.21.11
+
+Lưu ý: mã này CHƯA được biên dịch hay chạy thử.
+
+A. TẠO FILE .JAR (chọn 1 cách)
+
+Cách 1 - Trên máy (cần cài Java 21, lần đầu cần mạng):
+  1. Giải nén, mở cửa sổ lệnh trong thư mục atomic-bomb
+  2. Windows: gradlew.bat build      Mac/Linux: ./gradlew build
+  3. Lấy file trong build/libs/ (file KHÔNG có đuôi -sources)
+
+Cách 2 - Qua GitHub, không cần cài gì:
+  1. Tạo repository mới trên github.com
+  2. Tải toàn bộ nội dung thư mục này lên
+  3. Kiểm tra có file .github/workflows/build.yml. Nếu thiếu (thư mục ẩn),
+     bấm Add file > Create new file, gõ đúng đường dẫn đó và dán nội dung vào
+  4. Mở tab Actions, đợi dấu tích xanh, tải "atomic-bomb-jar"
+
+B. CÀI
+  1. Cài Fabric Loader cho 1.21.11 (fabricmc.net/use)
+  2. Bỏ Fabric API (bản cho 1.21.11) và file jar của mod vào thư mục mods
+
+C. CHƠI (nên dùng thế giới mới hoặc đã sao lưu!)
+  - Đào Quặng Uranium (cúp sắt trở lên, Y từ -48 đến 32, chỉ có ở vùng đất mới)
+  - Nung Uranium Thô thành Thỏi Uranium
+  - Lõi Bom: 8 Thỏi Uranium bao quanh 1 kim cương
+  - Atomic Bomb:  Sắt / Khối redstone / Sắt
+                  Sắt / Lõi Bom       / Sắt
+                  Sắt / Thuốc súng    / Sắt
+  - Chế độ sáng tạo: lấy trong tab Redstone
+  - Đặt xuống, chuột phải bằng tay không (hoặc cấp redstone), rồi CHẠY.
+  - Thoát game giữa chừng thì vụ nổ và vùng phóng xạ sẽ mất.

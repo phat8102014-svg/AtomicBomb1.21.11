@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["IRI", "ICI", "IGI"], "key": {"I": "minecraft:iron_ingot", "R": "minecraft:redstone_block", "C": "bom:bomb_core", "G": "minecraft:gunpowder"}, "result": {"id": "bom:atomic_bomb"}}
